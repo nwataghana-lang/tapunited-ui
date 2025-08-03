@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TapUnitedMonie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to TapUnitedMonie 💰</h1>
+
+    <script async src="https://telegram.org/js/telegram-widget.js?7"
+      data-telegram-login="TapUnitedBot"
+      data-size="large"
+      data-userpic="false"
+      data-request-access="write"
+      onlogin="onTelegramAuth(user)">
+    </script>
+
+    <div id="game" style="display:none;">
+      <p>Hello <span id="username"></span></p>
+      <p>Balance: <span id="balance">0</span> coins</p>
+      <button onclick="tap()">👆 TAP TO EARN</button>
+
+      <h3>Withdraw</h3>
+      <input type="text" id="account" placeholder="Your Opay/Bank/USDT">
+      <button onclick="withdraw()">Withdraw</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
